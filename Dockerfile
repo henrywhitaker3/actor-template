@@ -1,5 +1,7 @@
 FROM --platform=$BUILDPLATFORM golang:1.27.3 AS gob
 
+ARG TARGETARCH
+ARG TARGETOS
 ARG VERSION="unknown"
 
 WORKDIR /build
