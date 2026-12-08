@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM golang:1.27.4 AS gob
+FROM --platform=$BUILDPLATFORM golang:1.27.5 AS gob
 
 ARG TARGETARCH
 ARG TARGETOS
